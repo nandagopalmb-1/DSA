@@ -1,11 +1,11 @@
-arr=[]
+arr=[1,2,3,4,5,5,5,6,7]
 temp=[]
-n=int(input("Enter the number of elements "))
-for i in range(n):
-    element=int(input("Enter the element of the array "))
-    arr.append(element)
-for i in range(n):
-    for j in range(i+1,n):
-        if(arr[i]==arr[j]):
-            temp.append(arr[j])
-print("The duplicate elements are ",temp)
+duplicate=[]
+for i in range(len(arr)):
+    if arr[i] not in temp:
+        temp.append(arr[i])
+    else:
+        if(arr[i] not in duplicate):
+         duplicate.append(arr[i])
+print("The duplicate elements are ",duplicate)
+print(temp)
